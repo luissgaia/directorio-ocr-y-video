@@ -1,0 +1,31 @@
+{
+  "name": "Directorio Educativo · OCR y Rostro",
+  "short_name": "Directorio Edu",
+  "description": "Directorio de demostración con OCR, reconocimiento facial y captura de video local. Fines exclusivamente educativos.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#120d1c",
+  "theme_color": "#120d1c",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
